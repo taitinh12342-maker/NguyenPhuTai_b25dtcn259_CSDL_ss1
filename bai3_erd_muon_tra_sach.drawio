@@ -1,0 +1,157 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="erd_bai3" name="ERD_Bai_3_Muon_Tra_Sach">
+    <mxGraphModel dx="3884" dy="1453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" value="ERD (Chen) - Bài 3: Thiết kế nghiệp vụ Mượn/Trả sách&#xa;STATUS phải đặt ở mức chi tiết từng cuốn sách trong từng phiếu mượn" vertex="1">
+          <mxGeometry height="55" width="1140" x="230" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="students" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="STUDENTS" vertex="1">
+          <mxGeometry height="80" width="190" x="70" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="loan_cards" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="LOAN_CARDS" vertex="1">
+          <mxGeometry height="80" width="210" x="430" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="loan_details" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="LOAN_DETAILS&#xa;(Chi tiết mượn)" vertex="1">
+          <mxGeometry height="90" width="230" x="820" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="books" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="BOOKS" vertex="1">
+          <mxGeometry height="80" width="180" x="1220" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="has" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="HAS" vertex="1">
+          <mxGeometry height="60" width="90" x="310" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="contains" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="CONTAINS" vertex="1">
+          <mxGeometry height="60" width="100" x="685" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="refers" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="REFERS TO" vertex="1">
+          <mxGeometry height="60" width="100" x="1095" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="student_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="student_id (PK)" vertex="1">
+          <mxGeometry height="55" width="170" x="60" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="full_name" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="full_name" vertex="1">
+          <mxGeometry height="50" width="110" x="-120" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="class" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="class" vertex="1">
+          <mxGeometry height="50" width="100" x="100" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="card_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="card_id (PK)" vertex="1">
+          <mxGeometry height="55" width="160" x="450" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="created_date" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="created_date" vertex="1">
+          <mxGeometry height="50" width="140" x="430" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="borrow_date" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="borrow_date" vertex="1">
+          <mxGeometry height="50" width="140" x="760" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="due_date" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="due_date" vertex="1">
+          <mxGeometry height="50" width="120" x="920" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="status" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=1;" value="status&#xa;(Đã trả / Chưa trả)" vertex="1">
+          <mxGeometry height="70" width="170" x="860" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="return_date" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="return_date" vertex="1">
+          <mxGeometry height="50" width="130" x="690" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="book_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="book_id (PK)" vertex="1">
+          <mxGeometry height="55" width="160" x="1230" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="title_attr" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="title" vertex="1">
+          <mxGeometry height="50" width="100" x="1410" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="author_attr" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="author" vertex="1">
+          <mxGeometry height="50" width="110" x="1190" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="category_attr" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="category" vertex="1">
+          <mxGeometry height="50" width="120" x="1310" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="students" style="endArrow=none;html=1;strokeWidth=2;" target="has">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="has" style="endArrow=none;html=1;strokeWidth=2;" target="loan_cards">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="loan_cards" style="endArrow=none;html=1;strokeWidth=2;" target="contains">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="contains" style="endArrow=none;html=1;strokeWidth=2;" target="loan_details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="loan_details" style="endArrow=none;html=1;strokeWidth=2;" target="refers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="refers" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="265" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="405" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="645" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="790" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="1060" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="1195" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="student_id" style="endArrow=none;html=1;strokeWidth=2;" target="students">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="full_name" style="endArrow=none;html=1;strokeWidth=2;" target="students">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="class" style="endArrow=none;html=1;strokeWidth=2;" target="students">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="card_id" style="endArrow=none;html=1;strokeWidth=2;" target="loan_cards">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="created_date" style="endArrow=none;html=1;strokeWidth=2;" target="loan_cards">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="borrow_date" style="endArrow=none;html=1;strokeWidth=2;" target="loan_details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="due_date" style="endArrow=none;html=1;strokeWidth=2;" target="loan_details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="status" style="endArrow=none;html=1;strokeWidth=2;" target="loan_details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" edge="1" parent="1" source="return_date" style="endArrow=none;html=1;strokeWidth=2;" target="loan_details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" edge="1" parent="1" source="book_id" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a11" edge="1" parent="1" source="title_attr" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" edge="1" parent="1" source="author_attr" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a13" edge="1" parent="1" source="category_attr" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Thực thể sử dụng: STUDENTS, LOAN_CARDS, BOOKS và LOAN_DETAILS.&#xa;LOAN_DETAILS là phần bắt buộc để xử lý trường hợp một phiếu mượn nhiều sách&#xa;nhưng mỗi cuốn có thể được trả vào thời điểm khác nhau." vertex="1">
+          <mxGeometry height="110" width="460" x="70" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Logic STATUS: không đặt ở LOAN_CARDS vì một phiếu có thể chứa nhiều BOOKS.&#xa;Nếu sinh viên trả trước 1 cuốn trong 3 cuốn, LOAN_CARDS không thể biểu diễn&#xa;từng cuốn đã trả hay chưa. Vì vậy STATUS phải gắn vào LOAN_DETAILS." vertex="1">
+          <mxGeometry height="110" width="470" x="560" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Quan hệ:&#xa;STUDENTS (1) - (N) LOAN_CARDS&#xa;LOAN_CARDS (1) - (N) LOAN_DETAILS&#xa;BOOKS (1) - (N) LOAN_DETAILS" vertex="1">
+          <mxGeometry height="100" width="330" x="1070" y="560" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
